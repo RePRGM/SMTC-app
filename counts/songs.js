@@ -9,7 +9,7 @@ export default [
 
     youtubeId: "JDrqJsJdS5I",
 
-    countAudio: "audio/jalil-lopez-la-culpable-counts.wav",
+    countAudio: "audio/jalil-lopez-la-culpable-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -352,7 +352,7 @@ export default [
 
     youtubeId: "ChG9iovbxqc",
 
-    countAudio: "audio/jensen-lejania-counts.wav",
+    countAudio: "audio/jensen-lejania-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -746,7 +746,7 @@ export default [
 
     youtubeId: "iUWYY900Og8",
 
-    countAudio: "audio/dj-tony-pecino-roman-la-reina-counts.wav",
+    countAudio: "audio/dj-tony-pecino-roman-la-reina-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -1041,7 +1041,7 @@ export default [
 
     youtubeId: "q2H6rfzQzf8",
 
-    countAudio: "audio/jensen-carita-counts.wav",
+    countAudio: "audio/jensen-carita-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -1443,7 +1443,7 @@ export default [
 
     youtubeId: "qoOQoDDFl7c",
 
-    countAudio: "audio/pinto-picasso-vibras-counts.wav",
+    countAudio: "audio/pinto-picasso-vibras-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -1926,7 +1926,7 @@ export default [
 
     youtubeId: "m2BMtJBSw-U",
 
-    countAudio: "audio/prince-royce-paloma-mami-morfina-counts.wav",
+    countAudio: "audio/prince-royce-paloma-mami-morfina-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -2435,7 +2435,7 @@ export default [
 
     youtubeId: "G0ogqkZQdC8",
 
-    countAudio: "audio/aventura-obsesion-counts.wav",
+    countAudio: "audio/aventura-obsesion-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -2977,7 +2977,7 @@ export default [
 
     youtubeId: "0KU9MavztuM",
 
-    countAudio: "audio/romeo-santos-sexo-con-ropa-counts.wav",
+    countAudio: "audio/romeo-santos-sexo-con-ropa-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -3364,7 +3364,7 @@ export default [
 
     youtubeId: "W8r-eIhp4j0",
 
-    countAudio: "audio/romeo-santos-drake-odio-counts.wav",
+    countAudio: "audio/romeo-santos-drake-odio-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -3857,7 +3857,7 @@ export default [
 
     youtubeId: "DXiXPhvYuNU",
 
-    countAudio: "audio/romeo-santos-santana-necio-counts.wav",
+    countAudio: "audio/romeo-santos-santana-necio-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -4376,7 +4376,7 @@ export default [
 
     youtubeId: "ooVf28yRcFA",
 
-    countAudio: "audio/romeo-santos-swizz-beatz-premio-counts.wav",
+    countAudio: "audio/romeo-santos-swizz-beatz-premio-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -4858,7 +4858,7 @@ export default [
 
     youtubeId: "LbPIatqWm2M",
 
-    countAudio: "audio/kewin-cosmos-evidencias-counts.wav",
+    countAudio: "audio/kewin-cosmos-evidencias-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -5298,7 +5298,7 @@ export default [
 
     youtubeId: "TarQP-rtabI",
 
-    countAudio: "audio/romeo-santos-ozuna-sobredosis-counts.wav",
+    countAudio: "audio/romeo-santos-ozuna-sobredosis-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -5701,7 +5701,7 @@ export default [
 
     youtubeId: "JyqqfDG3b2g",
 
-    countAudio: "audio/prince-royce-el-amor-que-perdimos-counts.wav",
+    countAudio: "audio/prince-royce-el-amor-que-perdimos-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -6224,7 +6224,7 @@ export default [
 
     youtubeId: "YT3SeOnL2dg",
 
-    countAudio: "audio/prince-royce-mi-ultima-carta-counts.wav",
+    countAudio: "audio/prince-royce-mi-ultima-carta-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -6757,7 +6757,7 @@ export default [
 
     youtubeId: "IfCQe9xG5AY",
 
-    countAudio: "audio/kewin-cosmos-no-hay-vato-perfecto-counts.wav",
+    countAudio: "audio/kewin-cosmos-no-hay-vato-perfecto-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -7196,7 +7196,7 @@ export default [
 
     youtubeId: "5XGhHbNN45k",
 
-    countAudio: "audio/mickey-then-jr-por-que-te-niegas-counts.wav",
+    countAudio: "audio/mickey-then-jr-por-que-te-niegas-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -7672,7 +7672,7 @@ export default [
 
     youtubeId: "HLk73G2reQI",
 
-    countAudio: "audio/antonio-jose-la-noche-perfecta-counts.wav",
+    countAudio: "audio/antonio-jose-la-noche-perfecta-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -8027,7 +8027,7 @@ export default [
 
     youtubeId: "TY_HdTRNWBY",
 
-    countAudio: "audio/chantel-je-ne-sais-quoi-counts.wav",
+    countAudio: "audio/chantel-je-ne-sais-quoi-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -8397,7 +8397,7 @@ export default [
 
     youtubeId: "FW73-WycaUA",
 
-    countAudio: "audio/prince-royce-maria-becerra-te-espero-counts.wav",
+    countAudio: "audio/prince-royce-maria-becerra-te-espero-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -8898,7 +8898,7 @@ export default [
 
     youtubeId: "BGfGSn5p4xE",
 
-    countAudio: "audio/dj-nico-charles-luis-el-tonto-counts.wav",
+    countAudio: "audio/dj-nico-charles-luis-el-tonto-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -9381,7 +9381,7 @@ export default [
 
     youtubeId: "eeacmDTRK-c",
 
-    countAudio: "audio/dani-j-dimelo-cupido-me-recuerdas-counts.wav",
+    countAudio: "audio/dani-j-dimelo-cupido-me-recuerdas-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
@@ -9744,7 +9744,7 @@ export default [
 
     youtubeId: "gGswT4ZbG7A",
 
-    countAudio: "audio/dani-j-confiesale-counts.wav",
+    countAudio: "audio/dani-j-confiesale-counts.mp3",
     audioOffset: 0,
 
     allowSupplementalAudio: true,
